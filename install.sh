@@ -182,7 +182,7 @@ while [[ $# -gt 0 ]]; do
         fi
         ;;
     *)
-        error_exit "Unknown option '%s'" "$1"
+        error_exit "Unknown option '$1'"
         ;;
     esac
 done
